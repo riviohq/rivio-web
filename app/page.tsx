@@ -4,7 +4,6 @@ import { Hero, Introduction, AppTabs, CitySearch, ContactUs } from "@/components
 import ProgressShowcase from "@/components/ProgressShowcase";
 import LearnShowcase from "@/components/LearnShowcase";
 import FrontDeskShowcase from "@/components/FrontDeskShowcase";
-import VisitorsShowcase from "@/components/VisitorsShowcase";
 
 export default function Home() {
   return (
@@ -13,7 +12,6 @@ export default function Home() {
       <LearnShowcase />
       <ProgressShowcase />
       <FrontDeskShowcase />
-      <VisitorsShowcase />
       <Introduction />
       <AppTabs />
       <CitySearch />

@@ -10,6 +10,9 @@ import {
   ShieldCheck,
   CalendarRange,
   MessageSquare,
+  ClipboardList,
+  BellRing,
+  BadgeCheck,
 } from "lucide-react";
 
 const HIGHLIGHTS = [
@@ -19,6 +22,21 @@ const HIGHLIGHTS = [
     text: "Onboard a walk-in, issue a cash pass, and get them training the same visit.",
   },
   {
+    icon: ClipboardList,
+    title: "Visitors & follow-ups",
+    text: "Record walk-in enquiries with a remark and follow-up date, with date-wise history for every visitor.",
+  },
+  {
+    icon: BellRing,
+    title: "Follow-up reminders",
+    text: "Reminders at 10 AM and 6 PM IST on the due day, plus a Follow-up due badge on the Dashboard.",
+  },
+  {
+    icon: BadgeCheck,
+    title: "Know who joined",
+    text: "Visitors who buy a pass at your business are marked Purchased automatically and follow-ups stop.",
+  },
+  {
     icon: ShieldCheck,
     title: "Existing members stay safe",
     text: "If the number already exists, Rivio adds the pass only — name and photo stay unchanged.",
@@ -26,7 +44,7 @@ const HIGHLIGHTS = [
   {
     icon: LayoutDashboard,
     title: "Front Desk on Dashboard",
-    text: "Pick your venue, then jump to customers, visits, passes, wallet, or your space.",
+    text: "Pick your venue, then jump to customers, visits, passes, wallet, or Expiring soon.",
   },
   {
     icon: Users,
@@ -35,8 +53,8 @@ const HIGHLIGHTS = [
   },
   {
     icon: CalendarRange,
-    title: "Smarter date defaults",
-    text: "Customers look back years; visits and expired passes open on useful ranges.",
+    title: "Expiring soon",
+    text: "Passes ending in the next 7, 15, or 30 days, with call and one-tap renew.",
   },
   {
     icon: MessageSquare,
@@ -70,11 +88,11 @@ export default function FrontDeskShowcase() {
             id="front-desk-heading"
             className="text-3xl md:text-5xl font-semibold text-[#1d1d1f] tracking-[-0.02em] mb-4"
           >
-            Add customer. Run the desk.
+            Add customer. Follow up. Run the desk.
           </h2>
           <p className="text-lg md:text-xl text-[#86868b] leading-relaxed">
-            Rivio Partner now helps gyms onboard members at the counter, issue cash
-            passes, and open desk tools from one Front Desk strip on the Dashboard.
+            Rivio Partner helps gyms onboard members at the counter, issue cash passes,
+            follow up with every visitor, and open desk tools from the Dashboard.
           </p>
         </motion.div>
 

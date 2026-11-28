@@ -7,7 +7,6 @@ import ProgressShowcase from '@/components/ProgressShowcase'
 import SmartLockShowcase from '@/components/SmartLockShowcase'
 import LearnShowcase from '@/components/LearnShowcase'
 import FrontDeskShowcase from '@/components/FrontDeskShowcase'
-import VisitorsShowcase from '@/components/VisitorsShowcase'
 
 export default function FeaturesPage() {
   useEffect(() => {
@@ -35,7 +34,6 @@ export default function FeaturesPage() {
       </div>
 
       <LearnShowcase />
-      <VisitorsShowcase />
       <FrontDeskShowcase />
       <SmartLockShowcase />
       <ProgressShowcase />
