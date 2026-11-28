@@ -7,6 +7,7 @@ import ProgressShowcase from '@/components/ProgressShowcase'
 import SmartLockShowcase from '@/components/SmartLockShowcase'
 import LearnShowcase from '@/components/LearnShowcase'
 import FrontDeskShowcase from '@/components/FrontDeskShowcase'
+import VisitorsShowcase from '@/components/VisitorsShowcase'
 
 export default function FeaturesPage() {
   useEffect(() => {
@@ -27,12 +28,14 @@ export default function FeaturesPage() {
           </motion.h1>
           <p className="text-center text-[#86868b] mt-2 text-lg max-w-3xl mx-auto">
             Gym finder, Learn hub with AI Personal Trainer, workout tracker, pay per day,
-            smart door unlock, Add customer, partner Team tools, and everything else in Rivio.
+            smart door unlock, Visitors &amp; follow-ups, Add customer, partner Team tools, and
+            everything else in Rivio.
           </p>
         </div>
       </div>
 
       <LearnShowcase />
+      <VisitorsShowcase />
       <FrontDeskShowcase />
       <SmartLockShowcase />
       <ProgressShowcase />

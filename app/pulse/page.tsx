@@ -75,6 +75,37 @@ type ReleasePost = {
 /** Newest first. Add new entries at the top and keep `lib/pulsePublicationDates.ts` in sync. */
 const RELEASES: ReleasePost[] = [
   {
+    iso: "2026-11-28",
+    label: "November 28, 2026",
+    kind: "release",
+    title: "Visitors is live: record walk-ins, follow up on time, and see who joined",
+    summary:
+      "Rivio Partner now has Visitors — a simple way for your front desk to record walk-in enquiries, schedule follow-ups, keep date-wise remarks, and see which visitors went on to buy a pass at your business. Update Rivio Partner on the App Store or Google Play.",
+    detail:
+      "When someone visits to ask about your gym or studio, tap Add visitor and save their name, mobile, gender, an optional photo, a remark about the conversation, and a follow-up date. On that day Rivio Partner reminds you at 10 AM and 6 PM IST, and Follow-ups on the Dashboard turns red with a badge until you call back. Every call adds a dated remark to the visitor's follow-up history, so anyone on the desk can continue the conversation. When a visitor buys a pass at your business — in the app or as a cash pass at reception — Rivio marks them Purchased automatically and stops follow-ups; passes bought at other gyms never count. Visitors also get a Rivio member account and a service SMS so they can see their visit and passes in the Rivio app. Alongside Visitors, the Dashboard adds Expiring soon: passes ending in the next 7, 15, or 30 days with call and one-tap renew.",
+    highlights: [
+      "Add visitor: name, mobile, gender, optional photo, remark, and follow-up date",
+      "Follow-up reminders at 10 AM and 6 PM IST on the due day",
+      "Red Follow-up due badge on the Dashboard — opens Due, or Upcoming when nothing is due",
+      "Tabs for All, Due, Upcoming, Purchased, and Not interested, with search and a 6-month date filter",
+      "Date-wise follow-up history for every visitor",
+      "Marked Purchased automatically when they buy a pass at your business; Mark as purchased by hand when needed",
+      "Visitors get a Rivio account and a service SMS about their visit",
+      "Expiring soon: passes ending in 7, 15, or 30 days with call and one-tap renew",
+      "Smoother scrolling on list screens and updated Help & Support in both apps",
+    ],
+    whatsNext:
+      "We are adding more desk insights on top of Visitors. Tell us what would help your team at partners@rivioapp.com.",
+    cover: {
+      variant: "partner-update",
+      badge: "Rivio Partner · 28 Nov 2026",
+      headline: "Visitors",
+      subline: "Record walk-ins, follow up on time, see who joined",
+      tags: ["Follow-ups", "Purchased", "Expiring soon"],
+    },
+    showStoreLinks: true,
+  },
+  {
     iso: "2026-11-09",
     label: "November 9, 2026",
     kind: "release",

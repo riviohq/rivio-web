@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ChevronDown, ChevronUp, Mail, MessageCircle, Building2, Rocket, DollarSign, Ticket, BarChart3, Settings, Users, Lock } from 'lucide-react'
+import { ChevronDown, ChevronUp, Mail, MessageCircle, Building2, Rocket, DollarSign, Ticket, BarChart3, Settings, Users, Lock, ClipboardList } from 'lucide-react'
 import Link from 'next/link'
 
 export default function PartnerHelpPage() {
@@ -117,6 +117,42 @@ export default function PartnerHelpPage() {
         {
           question: "What do members see on the Team tab?",
           answer: "Members see the Team tab when they open your studio from the gym finder.\n\nDisplayed items can include:\n• Staff names and roles\n• Photos you uploaded in Manage Team\n• Bios or titles you provided\n\nMembers do not see staff mobile numbers used for complimentary passes. Content is shown as you publish it, so review Team regularly for accuracy."
+        }
+      ]
+    },
+    {
+      category: 'Visitors & Follow-ups',
+      icon: ClipboardList,
+      color: 'from-amber-500/20 to-yellow-500/20',
+      borderColor: 'border-amber-500/20',
+      items: [
+        {
+          question: "What is Visitors in RIVIO Partner?",
+          answer: "Visitors helps your front desk turn enquiries into members.\n\nWhen someone walks in to ask about your gym or studio, record them as a visitor with:\n• Full name and mobile number\n• Gender\n• Optional photo\n• A remark about the conversation (required)\n• A follow-up date\n\nOpen it from Visitors on the Dashboard or Add visitor at the front desk. Visitors are saved per business, so each venue keeps its own list."
+        },
+        {
+          question: "How do follow-up reminders work?",
+          answer: "Pick a follow-up date when you add a visitor or add a remark.\n\nOn that day RIVIO Partner sends a reminder at 10:00 AM and 6:00 PM IST listing every visitor due for a call.\n\nOn the Dashboard:\n• Follow-ups turns red with a badge when visitors are due\n• Tapping it opens the Due tab (or Upcoming when nothing is due)\n\nAdd a new remark with the next date after each call to keep the follow-up going."
+        },
+        {
+          question: "What are the Visitors tabs?",
+          answer: "Visitors are grouped into clear tabs, each with a count:\n\n• All: every visitor in the selected dates\n• Due: follow-up date is today or earlier\n• Upcoming: follow-up scheduled for a later date\n• Purchased: bought a pass at your business\n• Not interested: closed by your team\n\nSearch by name or mobile, and use the date filter (last 6 months by default) to look further back."
+        },
+        {
+          question: "How is a visitor marked as Purchased?",
+          answer: "Automatically: when a visitor buys a pass at the same business after their visit — through the app or as a cash pass at reception — Rivio marks them Purchased and stops follow-ups.\n\nPasses bought at a different gym do not count.\n\nManually: open the visitor and tap Mark as purchased if they joined in a way Rivio cannot see. The visitor detail shows the pass type, dates, and whether it is still active."
+        },
+        {
+          question: "Can I see the history of remarks?",
+          answer: "Yes. Every visitor has a date-wise Follow-up history.\n\nIt shows each remark your team added, the follow-up date chosen, and status changes such as Purchased or Not interested — so anyone on the desk can pick up where the last person left off."
+        },
+        {
+          question: "Does the visitor get a Rivio account or SMS?",
+          answer: "Yes. Recording a visitor creates a Rivio member account for their mobile number (if they do not already have one), just like Add customer. Existing members keep their profile unchanged.\n\nThe visitor receives a service SMS letting them know their visit was recorded and that they can log in to the Rivio app to see their account, visits, and passes. No promotional messages are sent."
+        },
+        {
+          question: "What is Expiring soon on the Dashboard?",
+          answer: "Expiring soon lists members whose passes end in the next 7, 15, or 30 days, grouped by days left.\n\nFrom each member you can:\n• Call them directly\n• Tap Renew to issue the next pass with their details already filled in\n\nMembers who have already renewed are left out, so the list only shows who still needs a call."
         }
       ]
     },

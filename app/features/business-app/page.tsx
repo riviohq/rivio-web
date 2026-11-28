@@ -5,6 +5,7 @@ import { useInView } from 'framer-motion'
 import { useRef, useEffect } from 'react'
 import ScreenshotShowcase from '@/components/ScreenshotShowcase'
 import FrontDeskShowcase from '@/components/FrontDeskShowcase'
+import VisitorsShowcase from '@/components/VisitorsShowcase'
 import SmartLockShowcase from '@/components/SmartLockShowcase'
 
 export default function BusinessAppFeaturesPage() {
@@ -30,12 +31,13 @@ export default function BusinessAppFeaturesPage() {
             Business <span className="text-amber-500">App Features</span>
           </motion.h1>
           <p className="text-center text-[#86868b] mt-2 text-lg max-w-3xl mx-auto">
-            Tools built for gyms and studios: Add customer, Front Desk, teams, smart door
-            unlock, passes, check-ins, and payouts
+            Tools built for gyms and studios: Visitors &amp; follow-ups, Add customer, Front Desk,
+            expiring passes, teams, smart door unlock, passes, check-ins, and payouts
           </p>
         </div>
       </div>
 
+      <VisitorsShowcase />
       <FrontDeskShowcase />
       <SmartLockShowcase />
       {/* Feature Cards Section - Show only partner/business cards */}
