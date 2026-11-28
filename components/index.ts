@@ -17,4 +17,3 @@ export { default as ScreenshotShowcase } from "./ScreenshotShowcase";
 export { default as ProgressShowcase } from "./ProgressShowcase";
 export { default as LearnShowcase } from "./LearnShowcase";
 export { default as FrontDeskShowcase } from "./FrontDeskShowcase";
-export { default as VisitorsShowcase } from "./VisitorsShowcase";

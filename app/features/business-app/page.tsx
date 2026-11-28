@@ -5,7 +5,6 @@ import { useInView } from 'framer-motion'
 import { useRef, useEffect } from 'react'
 import ScreenshotShowcase from '@/components/ScreenshotShowcase'
 import FrontDeskShowcase from '@/components/FrontDeskShowcase'
-import VisitorsShowcase from '@/components/VisitorsShowcase'
 import SmartLockShowcase from '@/components/SmartLockShowcase'
 
 export default function BusinessAppFeaturesPage() {
@@ -37,7 +36,6 @@ export default function BusinessAppFeaturesPage() {
         </div>
       </div>
 
-      <VisitorsShowcase />
       <FrontDeskShowcase />
       <SmartLockShowcase />
       {/* Feature Cards Section - Show only partner/business cards */}
