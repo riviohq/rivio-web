@@ -15,8 +15,8 @@ import { SITE_CONTENT_UPDATED_DATE, SITE_URL } from "@/lib/siteContent";
  * After deploy: resubmit sitemap in Search Console; request indexing for `/`,
  * `/pulse/`, `/features/`, and About pages when content changes.
  *
- * Current bump (SITE_CONTENT_UPDATED_DATE): Rivio 1.10.261109 —
- * Learn hub + AI Personal Trainer (member) + Add customer / Front Desk (partner).
+ * Current bump (SITE_CONTENT_UPDATED_DATE): 28 Nov 2026 —
+ * Visitors & follow-ups + Expiring soon (partner) on home, features, partner pages, support FAQs, and Pulse.
  */
 
 const contentRefresh = new Date(`${SITE_CONTENT_UPDATED_DATE}T12:00:00.000Z`);
@@ -71,7 +71,7 @@ const ROUTES: RouteEntry[] = [
   },
   { path: "/founder/", priority: 0.94, changeFrequency: "weekly", lastModified: contentRefresh },
 
-  // About (member + partner) — refreshed with Learn hub & Front Desk
+  // About (member + partner)
   {
     path: "/members/about-us/",
     priority: 0.93,
@@ -97,7 +97,7 @@ const ROUTES: RouteEntry[] = [
     lastModified: contentRefresh,
   },
 
-  // Product / features (Learn hub + Front Desk + workout tracker + door lock)
+  // Product / features (Visitors + Front Desk + Learn hub + workout tracker + door lock)
   {
     path: "/features/",
     priority: 0.9,
@@ -143,7 +143,7 @@ const ROUTES: RouteEntry[] = [
     lastModified: contentRefresh,
   },
 
-  // Help / support (Progress + Team + Door Lock + desk FAQs)
+  // Help / support (Visitors + Progress + Team + Door Lock + desk FAQs)
   {
     path: "/members/support/",
     priority: 0.72,

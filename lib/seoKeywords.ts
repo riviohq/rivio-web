@@ -113,6 +113,16 @@ const partnerDesk = k([
   "gym walk-in pass app",
 ]);
 
+const partnerVisitors = k([
+  "Rivio Visitors",
+  "gym visitor management app",
+  "gym enquiry follow-up app",
+  "gym lead follow-up reminders",
+  "walk-in enquiry tracker gym",
+  "gym CRM app India",
+  "gym pass expiry reminder app",
+]);
+
 const workoutTracker = k([
   "workout tracker",
   "workout tracker app",
@@ -346,6 +356,7 @@ export const SITE_SEO_KEYWORDS = dedupe([
   ...workoutTracker,
   ...learnHub,
   ...partnerDesk,
+  ...partnerVisitors,
   ...founder,
   ...premium,
   ...longTail,

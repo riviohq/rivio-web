@@ -30,7 +30,7 @@ import { SITE_CONTENT_UPDATED_DATE, SITE_URL } from "@/lib/siteContent";
 export const metadata: Metadata = {
   title: "Partner with Rivio: Register Your Studio + Front Desk Tools",
   description:
-    "List your gym or wellness studio on Rivio. Add customers at the desk, QR check-ins, passes, earnings, and optional smart door unlock. No upfront registration charges.",
+    "List your gym or wellness studio on Rivio. Add customers at the desk, record visitors with follow-up reminders, QR check-ins, passes, earnings, and optional smart door unlock. No upfront registration charges.",
   keywords: [
     "partner with Rivio",
     "register studio on Rivio",
@@ -40,6 +40,8 @@ export const metadata: Metadata = {
     "pay per day fitness partner",
     "Rivio Add customer",
     "gym front desk app",
+    "gym visitor follow-up app",
+    "gym enquiry management app",
     "gym smart door lock Rivio",
     "TTLock gym unlock",
   ],
@@ -497,6 +499,53 @@ export default function PartnerWithRivioPage() {
               className="mt-6 inline-flex items-center gap-2 rounded-xl bg-amber-600 px-5 py-3 text-sm font-semibold text-white shadow-md shadow-amber-600/25 hover:bg-amber-700"
             >
               See partner desk features
+              <ChevronDown className="h-4 w-4 -rotate-90" />
+            </Link>
+          </div>
+        </section>
+
+        {/* Visitors & follow-ups */}
+        <section className="mb-16">
+          <div className="overflow-hidden rounded-3xl border border-amber-200 bg-gradient-to-br from-amber-50 via-white to-white p-8 shadow-xl shadow-amber-900/5 md:p-12">
+            <div className="mb-4 flex items-center gap-3">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-amber-500 to-amber-600 shadow-lg shadow-amber-500/25">
+                <Users className="h-7 w-7 text-white" />
+              </div>
+              <h2 className="text-2xl font-bold text-gray-900 md:text-3xl">
+                Visitors &amp; follow-ups
+              </h2>
+            </div>
+            <p className="max-w-3xl leading-relaxed text-gray-700">
+              Every enquiry at your front desk is a future member. Record walk-in visitors in Rivio
+              Partner, schedule a follow-up, and let Rivio remind your team on the right day.
+            </p>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              <li className="flex gap-2 text-gray-700">
+                <CheckCircle className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-600" />
+                Record name, mobile, gender, optional photo, and a remark
+              </li>
+              <li className="flex gap-2 text-gray-700">
+                <CheckCircle className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-600" />
+                Follow-up reminders at 10 AM and 6 PM IST
+              </li>
+              <li className="flex gap-2 text-gray-700">
+                <CheckCircle className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-600" />
+                Date-wise remark history for every visitor
+              </li>
+              <li className="flex gap-2 text-gray-700">
+                <CheckCircle className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-600" />
+                Marked Purchased automatically when they buy a pass at your business
+              </li>
+              <li className="flex gap-2 text-gray-700">
+                <LayoutDashboard className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-600" />
+                Follow-up due badge and Expiring soon on the Dashboard
+              </li>
+            </ul>
+            <Link
+              href="/features/business-app/#visitors"
+              className="mt-6 inline-flex items-center gap-2 rounded-xl bg-amber-600 px-5 py-3 text-sm font-semibold text-white shadow-md shadow-amber-600/25 hover:bg-amber-700"
+            >
+              See visitor features
               <ChevronDown className="h-4 w-4 -rotate-90" />
             </Link>
           </div>

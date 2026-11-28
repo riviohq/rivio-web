@@ -12,20 +12,22 @@ const partnerSteps = [
   { icon: QrCode, text: 'Set up QR codes', description: 'One code per location for check-in' },
   { icon: CheckCircle, text: 'Add customer at desk', description: 'Cash pass onboard in one flow' },
   { icon: DollarSign, text: 'Pay-per-day and passes', description: 'Earn from day visits and longer passes' },
-  { icon: BarChart3, text: 'Clear activity', description: 'Visits, renewals, and earnings at a glance' },
+  { icon: BarChart3, text: 'Visitor follow-ups', description: 'Record enquiries and get reminded to call back' },
   { icon: Settings, text: 'Run every location', description: 'Manage venues from one Partner app' },
 ]
 
 const partnerFeatures = [
   { title: 'Dashboard & Front Desk', description: 'Revenue overview plus shortcuts to customers, visits, passes, wallet, and your space.' },
   { title: 'Add customer', description: 'Onboard members and issue cash passes. Existing profiles stay unchanged when you only add a pass.' },
+  { title: 'Visitors & follow-ups', description: 'Record walk-in enquiries with remarks and a follow-up date. Reminders at 10 AM and 6 PM IST; visitors who buy a pass at your business are marked Purchased.' },
+  { title: 'Expiring soon', description: 'Passes ending in the next 7, 15, or 30 days, with call and one-tap renew from the Dashboard.' },
   { title: 'Earnings and settlements', description: 'Request payouts and review transaction history securely.' },
   { title: 'Live activity', description: 'Check-ins, pass purchases, and renewals as they happen.' },
   { title: 'QR check-in', description: 'Generate and manage venue QR codes across locations.' },
   { title: 'Smart door unlock', description: 'Connect TTLock or an unlock link so pass holders open the door from Rivio.' },
   { title: 'Multi-location', description: 'One Partner app for every venue you operate.' },
   { title: 'Members', description: 'My Customers search with wider date defaults so past visits stay findable.' },
-  { title: 'Passes and renewals', description: 'Active passes, expiry alerts, and renewal flows.' },
+  { title: 'Passes and renewals', description: 'Active passes, expiring-soon list, and renewal flows.' },
   { title: 'Team and operations', description: 'Manage Team profiles, pricing, and location details in one place.' },
 ]
 
